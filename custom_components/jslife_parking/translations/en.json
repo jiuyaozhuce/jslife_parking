@@ -1,0 +1,64 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "title": "Jslife Monthly Card",
+                "description": "Enter parameters captured from the Jslife H5 page (cardId / userId / channelCode). Car plate is optional - it is fetched automatically. To add more plates, open Configure after setup.",
+                "data": {
+                    "card_id": "cardId",
+                    "user_id": "userId",
+                    "channel_code": "channelCode",
+                    "car_no": "Car plate (optional, auto-detected)"
+                }
+            }
+        },
+        "error": {
+            "cannot_connect": "Cannot connect to the Jslife API, check parameters and network",
+            "unknown": "Unknown error, check the logs",
+            "already_configured": "This card already exists"
+        },
+        "abort": {
+            "already_configured": "This card is already configured",
+            "no_cards": "No cards to remove",
+            "cannot_remove_last_card": "Keep at least one card, or delete the integration entirely"
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "title": "Manage cards",
+                "menu_options": {
+                    "add_card": "Add car plate",
+                    "remove_card": "Remove car plate"
+                }
+            },
+            "add_card": {
+                "title": "Add car plate",
+                "description": "Enter parameters captured from the Jslife H5 page (cardId / userId / channelCode). Car plate is optional.",
+                "data": {
+                    "card_id": "cardId",
+                    "user_id": "userId",
+                    "channel_code": "channelCode",
+                    "car_no": "Car plate (optional, auto-detected)"
+                }
+            },
+            "remove_card": {
+                "title": "Remove car plate",
+                "description": "Select the plate to remove.",
+                "data": {
+                    "car_no": "Car plate"
+                }
+            }
+        }
+    },
+    "entity": {
+        "sensor": {
+            "remain_days": {"name": "Days remaining"},
+            "park_name": {"name": "Parking lot"},
+            "end_time": {"name": "Card expiry date"}
+        },
+        "button": {
+            "refresh": {"name": "Refresh now"}
+        }
+    }
+}

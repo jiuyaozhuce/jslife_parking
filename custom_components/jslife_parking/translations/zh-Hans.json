@@ -1,0 +1,72 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "title": "捷停车月卡",
+                "description": "填写从捷停车 H5 抓包得到的参数（cardId / userId / channelCode）。车牌号可留空，系统会自动从接口获取。添加更多车牌：配置完成后再进「系统选项」继续添加。",
+                "data": {
+                    "card_id": "cardId（月卡ID）",
+                    "user_id": "userId（用户ID）",
+                    "channel_code": "channelCode（渠道码）",
+                    "car_no": "车牌号（可留空，自动获取）"
+                }
+            }
+        },
+        "error": {
+            "cannot_connect": "无法连接捷停车接口，请检查参数和网络",
+            "unknown": "未知错误，请查看日志",
+            "already_configured": "该月卡已存在"
+        },
+        "abort": {
+            "already_configured": "该月卡已配置",
+            "no_cards": "没有可删除的卡",
+            "cannot_remove_last_card": "至少保留一张卡，如需全部删除请直接删除此集成"
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "title": "管理月卡",
+                "menu_options": {
+                    "add_card": "添加车牌",
+                    "remove_card": "删除车牌"
+                }
+            },
+            "add_card": {
+                "title": "添加车牌",
+                "description": "填写从捷停车 H5 抓包得到的参数（cardId / userId / channelCode）。车牌号可留空，系统会自动从接口获取。",
+                "data": {
+                    "card_id": "cardId（月卡ID）",
+                    "user_id": "userId（用户ID）",
+                    "channel_code": "channelCode（渠道码）",
+                    "car_no": "车牌号（可留空，自动获取）"
+                }
+            },
+            "remove_card": {
+                "title": "删除车牌",
+                "description": "选择要删除的车牌。",
+                "data": {
+                    "car_no": "车牌号"
+                }
+            }
+        }
+    },
+    "entity": {
+        "sensor": {
+            "remain_days": {
+                "name": "月卡剩余天数"
+            },
+            "park_name": {
+                "name": "停车场"
+            },
+            "end_time": {
+                "name": "月卡到期日"
+            }
+        },
+        "button": {
+            "refresh": {
+                "name": "立即刷新"
+            }
+        }
+    }
+}

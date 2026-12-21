@@ -1,0 +1,13 @@
+{
+  "domain": "jslife_parking",
+  "name": "捷停车月卡 (jslife_parking)",
+  "codeowners": ["@jiuyaozhuce"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/jiuyaozhuce/jslife_parking",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/jiuyaozhuce/jslife_parking/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
