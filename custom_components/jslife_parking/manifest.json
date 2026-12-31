@@ -1,6 +1,6 @@
 {
   "domain": "jslife_parking",
-  "name": "捷停车月卡 (jslife_parking)",
+  "name": "捷停车月卡",
   "codeowners": ["@jiuyaozhuce"],
   "config_flow": true,
   "dependencies": [],
